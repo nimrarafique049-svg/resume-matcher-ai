@@ -1,0 +1,3120 @@
+[
+  {
+    "candidate_id": "C001",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [
+      "python ",
+      "Python",
+      "Node.js",
+      "JavaScript",
+      "Machine Learning"
+    ],
+    "resume_text": "Candidate with experience in python  Python Node.js JavaScript Machine Learning"
+  },
+  {
+    "candidate_id": "C002",
+    "city": "Lahore",
+    "years_exp": 0,
+    "raw_skills": [
+      "React",
+      "Machine Learning",
+      "python ",
+      "SQL",
+      "Python"
+    ],
+    "resume_text": "Candidate with experience in React Machine Learning python  SQL Python"
+  },
+  {
+    "candidate_id": "C003",
+    "city": "Peshawar",
+    "years_exp": 0,
+    "raw_skills": [
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in JavaScript"
+  },
+  {
+    "candidate_id": "C004",
+    "city": "Karachi",
+    "years_exp": 5,
+    "raw_skills": [
+      "JavaScript",
+      "CSS",
+      "Machine Learning",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in JavaScript CSS Machine Learning SQL"
+  },
+  {
+    "candidate_id": "C005",
+    "city": "Islamabad",
+    "years_exp": 2,
+    "raw_skills": [
+      "Node.js",
+      "Python",
+      "Java",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in Node.js Python Java SQL"
+  },
+  {
+    "candidate_id": "C006",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in JavaScript"
+  },
+  {
+    "candidate_id": "C007",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C008",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "NodeJS",
+      "HTML"
+    ],
+    "resume_text": "Candidate with experience in NodeJS HTML"
+  },
+  {
+    "candidate_id": "C009",
+    "city": "Peshawar",
+    "years_exp": 2,
+    "raw_skills": [
+      "Excel",
+      "Machine Learning",
+      "python ",
+      "SQL",
+      "HTML"
+    ],
+    "resume_text": "Candidate with experience in Excel Machine Learning python  SQL HTML"
+  },
+  {
+    "candidate_id": "C010",
+    "city": "Lahore",
+    "years_exp": 1,
+    "raw_skills": [
+      "HTML",
+      "NodeJS",
+      "React",
+      "JavaScript",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in HTML NodeJS React JavaScript python "
+  },
+  {
+    "candidate_id": "C011",
+    "city": "Lahore",
+    "years_exp": 4,
+    "raw_skills": [
+      "python ",
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in python  JavaScript"
+  },
+  {
+    "candidate_id": "C012",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "Excel",
+      "CSS"
+    ],
+    "resume_text": "Candidate with experience in Excel CSS"
+  },
+  {
+    "candidate_id": "C013",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "NodeJS",
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in NodeJS JavaScript"
+  },
+  {
+    "candidate_id": "C014",
+    "city": "Karachi",
+    "years_exp": 5,
+    "raw_skills": [
+      "CSS",
+      "Java",
+      "Machine Learning",
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in CSS Java Machine Learning JavaScript"
+  },
+  {
+    "candidate_id": "C015",
+    "city": "Karachi",
+    "years_exp": 3,
+    "raw_skills": [
+      "Node.js",
+      "CSS",
+      "Machine Learning"
+    ],
+    "resume_text": "Candidate with experience in Node.js CSS Machine Learning"
+  },
+  {
+    "candidate_id": "C016",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C017",
+    "city": "Lahore",
+    "years_exp": 1,
+    "raw_skills": [
+      "SQL",
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in SQL Node.js"
+  },
+  {
+    "candidate_id": "C018",
+    "city": "Multan",
+    "years_exp": 5,
+    "raw_skills": [
+      "React",
+      "NodeJS",
+      "JavaScript",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in React NodeJS JavaScript Excel"
+  },
+  {
+    "candidate_id": "C019",
+    "city": "Karachi",
+    "years_exp": 1,
+    "raw_skills": [
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in Node.js"
+  },
+  {
+    "candidate_id": "C020",
+    "city": "Islamabad",
+    "years_exp": 1,
+    "raw_skills": [
+      "Machine Learning",
+      "React",
+      "Node.js",
+      "SQL",
+      "CSS"
+    ],
+    "resume_text": "Candidate with experience in Machine Learning React Node.js SQL CSS"
+  },
+  {
+    "candidate_id": "C021",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [
+      "Machine Learning"
+    ],
+    "resume_text": "Candidate with experience in Machine Learning"
+  },
+  {
+    "candidate_id": "C022",
+    "city": "Lahore",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C023",
+    "city": "Multan",
+    "years_exp": 5,
+    "raw_skills": [
+      "Java",
+      "CSS",
+      "SQL",
+      "python ",
+      "HTML"
+    ],
+    "resume_text": "Candidate with experience in Java CSS SQL python  HTML"
+  },
+  {
+    "candidate_id": "C024",
+    "city": "Peshawar",
+    "years_exp": 2,
+    "raw_skills": [
+      "Node.js",
+      "Machine Learning",
+      "Python",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in Node.js Machine Learning Python python "
+  },
+  {
+    "candidate_id": "C025",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [
+      "NodeJS",
+      "python ",
+      "Node.js",
+      "SQL",
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in NodeJS python  Node.js SQL Java"
+  },
+  {
+    "candidate_id": "C026",
+    "city": "Islamabad",
+    "years_exp": 6,
+    "raw_skills": [
+      "React",
+      "Node.js",
+      "Machine Learning",
+      "Java",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in React Node.js Machine Learning Java python "
+  },
+  {
+    "candidate_id": "C027",
+    "city": "Peshawar",
+    "years_exp": 6,
+    "raw_skills": [
+      "JavaScript",
+      "Java",
+      "NodeJS",
+      "CSS"
+    ],
+    "resume_text": "Candidate with experience in JavaScript Java NodeJS CSS"
+  },
+  {
+    "candidate_id": "C028",
+    "city": "Peshawar",
+    "years_exp": 3,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C029",
+    "city": "Islamabad",
+    "years_exp": 1,
+    "raw_skills": [
+      "Python",
+      "python ",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in Python python  NodeJS"
+  },
+  {
+    "candidate_id": "C030",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C031",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C032",
+    "city": "Karachi",
+    "years_exp": 2,
+    "raw_skills": [
+      "Java",
+      "React",
+      "Excel",
+      "Machine Learning"
+    ],
+    "resume_text": "Candidate with experience in Java React Excel Machine Learning"
+  },
+  {
+    "candidate_id": "C033",
+    "city": "Karachi",
+    "years_exp": 2,
+    "raw_skills": [
+      "HTML",
+      "SQL",
+      "JavaScript",
+      "Machine Learning"
+    ],
+    "resume_text": "Candidate with experience in HTML SQL JavaScript Machine Learning"
+  },
+  {
+    "candidate_id": "C034",
+    "city": "Multan",
+    "years_exp": 6,
+    "raw_skills": [
+      "CSS",
+      "React",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in CSS React NodeJS"
+  },
+  {
+    "candidate_id": "C035",
+    "city": "Lahore",
+    "years_exp": 3,
+    "raw_skills": [
+      "python ",
+      "JavaScript",
+      "CSS"
+    ],
+    "resume_text": "Candidate with experience in python  JavaScript CSS"
+  },
+  {
+    "candidate_id": "C036",
+    "city": "Peshawar",
+    "years_exp": 6,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C037",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [
+      "HTML"
+    ],
+    "resume_text": "Candidate with experience in HTML"
+  },
+  {
+    "candidate_id": "C038",
+    "city": "Lahore",
+    "years_exp": 1,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C039",
+    "city": "Lahore",
+    "years_exp": 3,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C040",
+    "city": "Peshawar",
+    "years_exp": 1,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C041",
+    "city": "Karachi",
+    "years_exp": 6,
+    "raw_skills": [
+      "CSS",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in CSS Excel"
+  },
+  {
+    "candidate_id": "C042",
+    "city": "Peshawar",
+    "years_exp": 5,
+    "raw_skills": [
+      "React"
+    ],
+    "resume_text": "Candidate with experience in React"
+  },
+  {
+    "candidate_id": "C043",
+    "city": "Multan",
+    "years_exp": 1,
+    "raw_skills": [
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in Excel"
+  },
+  {
+    "candidate_id": "C044",
+    "city": "Lahore",
+    "years_exp": 4,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C045",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [
+      "SQL",
+      "React"
+    ],
+    "resume_text": "Candidate with experience in SQL React"
+  },
+  {
+    "candidate_id": "C046",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "CSS",
+      "React",
+      "python ",
+      "Python",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in CSS React python  Python SQL"
+  },
+  {
+    "candidate_id": "C047",
+    "city": "Karachi",
+    "years_exp": 6,
+    "raw_skills": [
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in JavaScript"
+  },
+  {
+    "candidate_id": "C048",
+    "city": "Islamabad",
+    "years_exp": 5,
+    "raw_skills": [
+      "Java",
+      "SQL",
+      "React"
+    ],
+    "resume_text": "Candidate with experience in Java SQL React"
+  },
+  {
+    "candidate_id": "C049",
+    "city": "Multan",
+    "years_exp": 6,
+    "raw_skills": [
+      "python "
+    ],
+    "resume_text": "Candidate with experience in python "
+  },
+  {
+    "candidate_id": "C050",
+    "city": "Lahore",
+    "years_exp": 6,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C051",
+    "city": "Lahore",
+    "years_exp": 1,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C052",
+    "city": "Multan",
+    "years_exp": 5,
+    "raw_skills": [
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in SQL"
+  },
+  {
+    "candidate_id": "C053",
+    "city": "Lahore",
+    "years_exp": 0,
+    "raw_skills": [
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in SQL"
+  },
+  {
+    "candidate_id": "C054",
+    "city": "Multan",
+    "years_exp": 2,
+    "raw_skills": [
+      "Python",
+      "SQL",
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in Python SQL Node.js"
+  },
+  {
+    "candidate_id": "C055",
+    "city": "Karachi",
+    "years_exp": 1,
+    "raw_skills": [
+      "React",
+      "Machine Learning",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in React Machine Learning Excel"
+  },
+  {
+    "candidate_id": "C056",
+    "city": "Peshawar",
+    "years_exp": 6,
+    "raw_skills": [
+      "JavaScript",
+      "Python"
+    ],
+    "resume_text": "Candidate with experience in JavaScript Python"
+  },
+  {
+    "candidate_id": "C057",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C058",
+    "city": "Peshawar",
+    "years_exp": 5,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C059",
+    "city": "Lahore",
+    "years_exp": 0,
+    "raw_skills": [
+      "Machine Learning",
+      "Java",
+      "Python",
+      "React"
+    ],
+    "resume_text": "Candidate with experience in Machine Learning Java Python React"
+  },
+  {
+    "candidate_id": "C060",
+    "city": "Peshawar",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C061",
+    "city": "Peshawar",
+    "years_exp": 0,
+    "raw_skills": [
+      "JavaScript",
+      "SQL",
+      "python ",
+      "React",
+      "Python"
+    ],
+    "resume_text": "Candidate with experience in JavaScript SQL python  React Python"
+  },
+  {
+    "candidate_id": "C062",
+    "city": "Peshawar",
+    "years_exp": 3,
+    "raw_skills": [
+      "CSS",
+      "HTML",
+      "React"
+    ],
+    "resume_text": "Candidate with experience in CSS HTML React"
+  },
+  {
+    "candidate_id": "C063",
+    "city": "Islamabad",
+    "years_exp": 1,
+    "raw_skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "resume_text": "Candidate with experience in JavaScript CSS"
+  },
+  {
+    "candidate_id": "C064",
+    "city": "Islamabad",
+    "years_exp": 5,
+    "raw_skills": [
+      "SQL",
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in SQL Java"
+  },
+  {
+    "candidate_id": "C065",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [
+      "python ",
+      "Python"
+    ],
+    "resume_text": "Candidate with experience in python  Python"
+  },
+  {
+    "candidate_id": "C066",
+    "city": "Peshawar",
+    "years_exp": 1,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C067",
+    "city": "Karachi",
+    "years_exp": 3,
+    "raw_skills": [
+      "Node.js",
+      "Java",
+      "NodeJS",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in Node.js Java NodeJS python "
+  },
+  {
+    "candidate_id": "C068",
+    "city": "Peshawar",
+    "years_exp": 2,
+    "raw_skills": [
+      "Java",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in Java Excel"
+  },
+  {
+    "candidate_id": "C069",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "CSS",
+      "Machine Learning",
+      "Python",
+      "React"
+    ],
+    "resume_text": "Candidate with experience in CSS Machine Learning Python React"
+  },
+  {
+    "candidate_id": "C070",
+    "city": "Lahore",
+    "years_exp": 0,
+    "raw_skills": [
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in Node.js"
+  },
+  {
+    "candidate_id": "C071",
+    "city": "Islamabad",
+    "years_exp": 1,
+    "raw_skills": [
+      "Machine Learning",
+      "Java",
+      "Node.js",
+      "HTML",
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in Machine Learning Java Node.js HTML JavaScript"
+  },
+  {
+    "candidate_id": "C072",
+    "city": "Lahore",
+    "years_exp": 0,
+    "raw_skills": [
+      "CSS",
+      "Node.js",
+      "Machine Learning",
+      "Excel",
+      "React"
+    ],
+    "resume_text": "Candidate with experience in CSS Node.js Machine Learning Excel React"
+  },
+  {
+    "candidate_id": "C073",
+    "city": "Karachi",
+    "years_exp": 2,
+    "raw_skills": [
+      "SQL",
+      "Node.js",
+      "Python",
+      "HTML",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in SQL Node.js Python HTML NodeJS"
+  },
+  {
+    "candidate_id": "C074",
+    "city": "Multan",
+    "years_exp": 6,
+    "raw_skills": [
+      "React"
+    ],
+    "resume_text": "Candidate with experience in React"
+  },
+  {
+    "candidate_id": "C075",
+    "city": "Karachi",
+    "years_exp": 6,
+    "raw_skills": [
+      "SQL",
+      "Machine Learning",
+      "Python",
+      "python ",
+      "CSS"
+    ],
+    "resume_text": "Candidate with experience in SQL Machine Learning Python python  CSS"
+  },
+  {
+    "candidate_id": "C076",
+    "city": "Islamabad",
+    "years_exp": 6,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C077",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in SQL"
+  },
+  {
+    "candidate_id": "C078",
+    "city": "Islamabad",
+    "years_exp": 1,
+    "raw_skills": [
+      "NodeJS",
+      "Python"
+    ],
+    "resume_text": "Candidate with experience in NodeJS Python"
+  },
+  {
+    "candidate_id": "C079",
+    "city": "Peshawar",
+    "years_exp": 0,
+    "raw_skills": [
+      "JavaScript",
+      "CSS",
+      "python ",
+      "NodeJS",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in JavaScript CSS python  NodeJS SQL"
+  },
+  {
+    "candidate_id": "C080",
+    "city": "Karachi",
+    "years_exp": 4,
+    "raw_skills": [
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in Java"
+  },
+  {
+    "candidate_id": "C081",
+    "city": "Karachi",
+    "years_exp": 3,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C082",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [
+      "CSS",
+      "JavaScript",
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in CSS JavaScript Node.js"
+  },
+  {
+    "candidate_id": "C083",
+    "city": "Karachi",
+    "years_exp": 5,
+    "raw_skills": [
+      "Python",
+      "Excel",
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in Python Excel JavaScript"
+  },
+  {
+    "candidate_id": "C084",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [
+      "Node.js",
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in Node.js JavaScript"
+  },
+  {
+    "candidate_id": "C085",
+    "city": "Islamabad",
+    "years_exp": 3,
+    "raw_skills": [
+      "JavaScript",
+      "SQL",
+      "NodeJS",
+      "Node.js",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in JavaScript SQL NodeJS Node.js python "
+  },
+  {
+    "candidate_id": "C086",
+    "city": "Lahore",
+    "years_exp": 2,
+    "raw_skills": [
+      "Machine Learning",
+      "SQL",
+      "React",
+      "NodeJS",
+      "Python"
+    ],
+    "resume_text": "Candidate with experience in Machine Learning SQL React NodeJS Python"
+  },
+  {
+    "candidate_id": "C087",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "HTML"
+    ],
+    "resume_text": "Candidate with experience in HTML"
+  },
+  {
+    "candidate_id": "C088",
+    "city": "Peshawar",
+    "years_exp": 4,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C089",
+    "city": "Multan",
+    "years_exp": 6,
+    "raw_skills": [
+      "React",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in React NodeJS"
+  },
+  {
+    "candidate_id": "C090",
+    "city": "Multan",
+    "years_exp": 1,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C091",
+    "city": "Lahore",
+    "years_exp": 6,
+    "raw_skills": [
+      "Python",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in Python SQL"
+  },
+  {
+    "candidate_id": "C092",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [
+      "CSS",
+      "React",
+      "JavaScript",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in CSS React JavaScript NodeJS"
+  },
+  {
+    "candidate_id": "C093",
+    "city": "Peshawar",
+    "years_exp": 2,
+    "raw_skills": [
+      "NodeJS",
+      "HTML",
+      "React",
+      "python ",
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in NodeJS HTML React python  Node.js"
+  },
+  {
+    "candidate_id": "C094",
+    "city": "Karachi",
+    "years_exp": 4,
+    "raw_skills": [
+      "SQL",
+      "NodeJS",
+      "React",
+      "Node.js",
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in SQL NodeJS React Node.js Java"
+  },
+  {
+    "candidate_id": "C095",
+    "city": "Peshawar",
+    "years_exp": 0,
+    "raw_skills": [
+      "SQL",
+      "CSS",
+      "Java",
+      "Node.js",
+      "React"
+    ],
+    "resume_text": "Candidate with experience in SQL CSS Java Node.js React"
+  },
+  {
+    "candidate_id": "C096",
+    "city": "Multan",
+    "years_exp": 3,
+    "raw_skills": [
+      "Node.js",
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in Node.js JavaScript"
+  },
+  {
+    "candidate_id": "C097",
+    "city": "Peshawar",
+    "years_exp": 5,
+    "raw_skills": [
+      "Excel",
+      "React",
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in Excel React JavaScript"
+  },
+  {
+    "candidate_id": "C098",
+    "city": "Lahore",
+    "years_exp": 1,
+    "raw_skills": [
+      "Java",
+      "CSS",
+      "python ",
+      "Node.js",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in Java CSS python  Node.js NodeJS"
+  },
+  {
+    "candidate_id": "C099",
+    "city": "Lahore",
+    "years_exp": 1,
+    "raw_skills": [
+      "Node.js",
+      "JavaScript",
+      "CSS",
+      "Java",
+      "Python"
+    ],
+    "resume_text": "Candidate with experience in Node.js JavaScript CSS Java Python"
+  },
+  {
+    "candidate_id": "C100",
+    "city": "Multan",
+    "years_exp": 1,
+    "raw_skills": [
+      "HTML",
+      "python ",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in HTML python  Excel"
+  },
+  {
+    "candidate_id": "C101",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [
+      "React",
+      "SQL",
+      "Excel",
+      "CSS",
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in React SQL Excel CSS JavaScript"
+  },
+  {
+    "candidate_id": "C102",
+    "city": "Multan",
+    "years_exp": 1,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C103",
+    "city": "Peshawar",
+    "years_exp": 5,
+    "raw_skills": [
+      "React"
+    ],
+    "resume_text": "Candidate with experience in React"
+  },
+  {
+    "candidate_id": "C104",
+    "city": "Peshawar",
+    "years_exp": 1,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C105",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C106",
+    "city": "Peshawar",
+    "years_exp": 3,
+    "raw_skills": [
+      "CSS",
+      "Machine Learning",
+      "React"
+    ],
+    "resume_text": "Candidate with experience in CSS Machine Learning React"
+  },
+  {
+    "candidate_id": "C107",
+    "city": "Peshawar",
+    "years_exp": 5,
+    "raw_skills": [
+      "HTML",
+      "Machine Learning",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in HTML Machine Learning SQL"
+  },
+  {
+    "candidate_id": "C108",
+    "city": "Multan",
+    "years_exp": 5,
+    "raw_skills": [
+      "React"
+    ],
+    "resume_text": "Candidate with experience in React"
+  },
+  {
+    "candidate_id": "C109",
+    "city": "Islamabad",
+    "years_exp": 6,
+    "raw_skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "resume_text": "Candidate with experience in JavaScript CSS"
+  },
+  {
+    "candidate_id": "C110",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [
+      "CSS",
+      "JavaScript",
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in CSS JavaScript Node.js"
+  },
+  {
+    "candidate_id": "C111",
+    "city": "Peshawar",
+    "years_exp": 0,
+    "raw_skills": [
+      "Node.js",
+      "JavaScript",
+      "React",
+      "NodeJS",
+      "Machine Learning"
+    ],
+    "resume_text": "Candidate with experience in Node.js JavaScript React NodeJS Machine Learning"
+  },
+  {
+    "candidate_id": "C112",
+    "city": "Karachi",
+    "years_exp": 4,
+    "raw_skills": [
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in Java"
+  },
+  {
+    "candidate_id": "C113",
+    "city": "Islamabad",
+    "years_exp": 6,
+    "raw_skills": [
+      "Java",
+      "JavaScript",
+      "python ",
+      "SQL",
+      "Machine Learning"
+    ],
+    "resume_text": "Candidate with experience in Java JavaScript python  SQL Machine Learning"
+  },
+  {
+    "candidate_id": "C114",
+    "city": "Multan",
+    "years_exp": 4,
+    "raw_skills": [
+      "SQL",
+      "Python",
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in SQL Python JavaScript"
+  },
+  {
+    "candidate_id": "C115",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [
+      "React",
+      "Python",
+      "HTML",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in React Python HTML SQL"
+  },
+  {
+    "candidate_id": "C116",
+    "city": "Multan",
+    "years_exp": 6,
+    "raw_skills": [
+      "Node.js",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in Node.js SQL"
+  },
+  {
+    "candidate_id": "C117",
+    "city": "Karachi",
+    "years_exp": 2,
+    "raw_skills": [
+      "React",
+      "Machine Learning",
+      "HTML",
+      "JavaScript",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in React Machine Learning HTML JavaScript Excel"
+  },
+  {
+    "candidate_id": "C118",
+    "city": "Islamabad",
+    "years_exp": 4,
+    "raw_skills": [
+      "Excel",
+      "Python",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in Excel Python SQL"
+  },
+  {
+    "candidate_id": "C119",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [
+      "Java",
+      "Excel",
+      "React",
+      "Machine Learning",
+      "Python"
+    ],
+    "resume_text": "Candidate with experience in Java Excel React Machine Learning Python"
+  },
+  {
+    "candidate_id": "C120",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C121",
+    "city": "Multan",
+    "years_exp": 3,
+    "raw_skills": [
+      "Java",
+      "Python",
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in Java Python Node.js"
+  },
+  {
+    "candidate_id": "C122",
+    "city": "Islamabad",
+    "years_exp": 3,
+    "raw_skills": [
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in Excel"
+  },
+  {
+    "candidate_id": "C123",
+    "city": "Lahore",
+    "years_exp": 5,
+    "raw_skills": [
+      "Node.js",
+      "SQL",
+      "React"
+    ],
+    "resume_text": "Candidate with experience in Node.js SQL React"
+  },
+  {
+    "candidate_id": "C124",
+    "city": "Peshawar",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C125",
+    "city": "Lahore",
+    "years_exp": 0,
+    "raw_skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "resume_text": "Candidate with experience in JavaScript CSS"
+  },
+  {
+    "candidate_id": "C126",
+    "city": "Karachi",
+    "years_exp": 1,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C127",
+    "city": "Peshawar",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C128",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in Java"
+  },
+  {
+    "candidate_id": "C129",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [
+      "JavaScript",
+      "Excel",
+      "Node.js",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in JavaScript Excel Node.js NodeJS"
+  },
+  {
+    "candidate_id": "C130",
+    "city": "Lahore",
+    "years_exp": 0,
+    "raw_skills": [
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in Node.js"
+  },
+  {
+    "candidate_id": "C131",
+    "city": "Multan",
+    "years_exp": 4,
+    "raw_skills": [
+      "HTML",
+      "CSS"
+    ],
+    "resume_text": "Candidate with experience in HTML CSS"
+  },
+  {
+    "candidate_id": "C132",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "JavaScript",
+      "python ",
+      "HTML",
+      "React",
+      "CSS"
+    ],
+    "resume_text": "Candidate with experience in JavaScript python  HTML React CSS"
+  },
+  {
+    "candidate_id": "C133",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "Python",
+      "NodeJS",
+      "Machine Learning",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in Python NodeJS Machine Learning SQL"
+  },
+  {
+    "candidate_id": "C134",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [
+      "CSS",
+      "NodeJS",
+      "Python",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in CSS NodeJS Python SQL"
+  },
+  {
+    "candidate_id": "C135",
+    "city": "Karachi",
+    "years_exp": 4,
+    "raw_skills": [
+      "NodeJS",
+      "CSS",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in NodeJS CSS Excel"
+  },
+  {
+    "candidate_id": "C136",
+    "city": "Peshawar",
+    "years_exp": 2,
+    "raw_skills": [
+      "React"
+    ],
+    "resume_text": "Candidate with experience in React"
+  },
+  {
+    "candidate_id": "C137",
+    "city": "Peshawar",
+    "years_exp": 2,
+    "raw_skills": [
+      "Machine Learning",
+      "Excel",
+      "CSS",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in Machine Learning Excel CSS SQL"
+  },
+  {
+    "candidate_id": "C138",
+    "city": "Islamabad",
+    "years_exp": 5,
+    "raw_skills": [
+      "JavaScript",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in JavaScript python "
+  },
+  {
+    "candidate_id": "C139",
+    "city": "Peshawar",
+    "years_exp": 4,
+    "raw_skills": [
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in Excel"
+  },
+  {
+    "candidate_id": "C140",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "Python",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in Python Excel"
+  },
+  {
+    "candidate_id": "C141",
+    "city": "Islamabad",
+    "years_exp": 2,
+    "raw_skills": [
+      "JavaScript",
+      "NodeJS",
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in JavaScript NodeJS Node.js"
+  },
+  {
+    "candidate_id": "C142",
+    "city": "Peshawar",
+    "years_exp": 1,
+    "raw_skills": [
+      "React",
+      "Node.js",
+      "Machine Learning",
+      "Python"
+    ],
+    "resume_text": "Candidate with experience in React Node.js Machine Learning Python"
+  },
+  {
+    "candidate_id": "C143",
+    "city": "Karachi",
+    "years_exp": 4,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C144",
+    "city": "Multan",
+    "years_exp": 5,
+    "raw_skills": [
+      "Machine Learning",
+      "JavaScript",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in Machine Learning JavaScript Excel"
+  },
+  {
+    "candidate_id": "C145",
+    "city": "Lahore",
+    "years_exp": 2,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C146",
+    "city": "Karachi",
+    "years_exp": 2,
+    "raw_skills": [
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in SQL"
+  },
+  {
+    "candidate_id": "C147",
+    "city": "Multan",
+    "years_exp": 6,
+    "raw_skills": [
+      "HTML",
+      "NodeJS",
+      "Excel",
+      "Machine Learning",
+      "CSS"
+    ],
+    "resume_text": "Candidate with experience in HTML NodeJS Excel Machine Learning CSS"
+  },
+  {
+    "candidate_id": "C148",
+    "city": "Islamabad",
+    "years_exp": 2,
+    "raw_skills": [
+      "NodeJS",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in NodeJS Excel"
+  },
+  {
+    "candidate_id": "C149",
+    "city": "Karachi",
+    "years_exp": 3,
+    "raw_skills": [
+      "JavaScript",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in JavaScript python "
+  },
+  {
+    "candidate_id": "C150",
+    "city": "Peshawar",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C151",
+    "city": "Multan",
+    "years_exp": 2,
+    "raw_skills": [
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in JavaScript"
+  },
+  {
+    "candidate_id": "C152",
+    "city": "Karachi",
+    "years_exp": 2,
+    "raw_skills": [
+      "HTML",
+      "Machine Learning",
+      "React",
+      "Node.js",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in HTML Machine Learning React Node.js python "
+  },
+  {
+    "candidate_id": "C153",
+    "city": "Karachi",
+    "years_exp": 2,
+    "raw_skills": [
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in NodeJS"
+  },
+  {
+    "candidate_id": "C154",
+    "city": "Peshawar",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C155",
+    "city": "Peshawar",
+    "years_exp": 2,
+    "raw_skills": [
+      "Python",
+      "React"
+    ],
+    "resume_text": "Candidate with experience in Python React"
+  },
+  {
+    "candidate_id": "C156",
+    "city": "Peshawar",
+    "years_exp": 2,
+    "raw_skills": [
+      "Java",
+      "CSS",
+      "Excel",
+      "python ",
+      "Python"
+    ],
+    "resume_text": "Candidate with experience in Java CSS Excel python  Python"
+  },
+  {
+    "candidate_id": "C157",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [
+      "Excel",
+      "React",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in Excel React NodeJS"
+  },
+  {
+    "candidate_id": "C158",
+    "city": "Lahore",
+    "years_exp": 4,
+    "raw_skills": [
+      "Excel",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in Excel python "
+  },
+  {
+    "candidate_id": "C159",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [
+      "python ",
+      "HTML",
+      "Python"
+    ],
+    "resume_text": "Candidate with experience in python  HTML Python"
+  },
+  {
+    "candidate_id": "C160",
+    "city": "Peshawar",
+    "years_exp": 4,
+    "raw_skills": [
+      "Node.js",
+      "python ",
+      "JavaScript",
+      "CSS"
+    ],
+    "resume_text": "Candidate with experience in Node.js python  JavaScript CSS"
+  },
+  {
+    "candidate_id": "C161",
+    "city": "Multan",
+    "years_exp": 5,
+    "raw_skills": [
+      "HTML",
+      "React",
+      "JavaScript",
+      "Machine Learning"
+    ],
+    "resume_text": "Candidate with experience in HTML React JavaScript Machine Learning"
+  },
+  {
+    "candidate_id": "C162",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "Node.js",
+      "HTML",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in Node.js HTML SQL"
+  },
+  {
+    "candidate_id": "C163",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "React",
+      "python ",
+      "JavaScript",
+      "HTML"
+    ],
+    "resume_text": "Candidate with experience in React python  JavaScript HTML"
+  },
+  {
+    "candidate_id": "C164",
+    "city": "Karachi",
+    "years_exp": 6,
+    "raw_skills": [
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in JavaScript"
+  },
+  {
+    "candidate_id": "C165",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C166",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "Excel",
+      "HTML",
+      "React"
+    ],
+    "resume_text": "Candidate with experience in Excel HTML React"
+  },
+  {
+    "candidate_id": "C167",
+    "city": "Islamabad",
+    "years_exp": 5,
+    "raw_skills": [
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in Node.js"
+  },
+  {
+    "candidate_id": "C168",
+    "city": "Karachi",
+    "years_exp": 2,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C169",
+    "city": "Peshawar",
+    "years_exp": 1,
+    "raw_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "SQL",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in HTML CSS JavaScript SQL python "
+  },
+  {
+    "candidate_id": "C170",
+    "city": "Karachi",
+    "years_exp": 2,
+    "raw_skills": [
+      "Java",
+      "Node.js",
+      "React",
+      "python ",
+      "Python"
+    ],
+    "resume_text": "Candidate with experience in Java Node.js React python  Python"
+  },
+  {
+    "candidate_id": "C171",
+    "city": "Lahore",
+    "years_exp": 5,
+    "raw_skills": [
+      "React",
+      "HTML",
+      "Node.js",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in React HTML Node.js Excel"
+  },
+  {
+    "candidate_id": "C172",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [
+      "Node.js",
+      "SQL",
+      "React",
+      "Machine Learning",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in Node.js SQL React Machine Learning Excel"
+  },
+  {
+    "candidate_id": "C173",
+    "city": "Lahore",
+    "years_exp": 0,
+    "raw_skills": [
+      "Python",
+      "SQL",
+      "NodeJS",
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in Python SQL NodeJS Node.js"
+  },
+  {
+    "candidate_id": "C174",
+    "city": "Peshawar",
+    "years_exp": 0,
+    "raw_skills": [
+      "CSS"
+    ],
+    "resume_text": "Candidate with experience in CSS"
+  },
+  {
+    "candidate_id": "C175",
+    "city": "Peshawar",
+    "years_exp": 5,
+    "raw_skills": [
+      "Node.js",
+      "HTML",
+      "Python",
+      "Java",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in Node.js HTML Python Java Excel"
+  },
+  {
+    "candidate_id": "C176",
+    "city": "Multan",
+    "years_exp": 5,
+    "raw_skills": [
+      "Java",
+      "HTML"
+    ],
+    "resume_text": "Candidate with experience in Java HTML"
+  },
+  {
+    "candidate_id": "C177",
+    "city": "Multan",
+    "years_exp": 3,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C178",
+    "city": "Karachi",
+    "years_exp": 3,
+    "raw_skills": [
+      "NodeJS",
+      "React",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in NodeJS React python "
+  },
+  {
+    "candidate_id": "C179",
+    "city": "Multan",
+    "years_exp": 6,
+    "raw_skills": [
+      "React",
+      "Excel",
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in React Excel Node.js"
+  },
+  {
+    "candidate_id": "C180",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C181",
+    "city": "Lahore",
+    "years_exp": 4,
+    "raw_skills": [
+      "Node.js",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in Node.js NodeJS"
+  },
+  {
+    "candidate_id": "C182",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [
+      "Python",
+      "CSS",
+      "Machine Learning",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in Python CSS Machine Learning Excel"
+  },
+  {
+    "candidate_id": "C183",
+    "city": "Islamabad",
+    "years_exp": 5,
+    "raw_skills": [
+      "Machine Learning"
+    ],
+    "resume_text": "Candidate with experience in Machine Learning"
+  },
+  {
+    "candidate_id": "C184",
+    "city": "Islamabad",
+    "years_exp": 5,
+    "raw_skills": [
+      "Excel",
+      "Python",
+      "JavaScript",
+      "Node.js",
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in Excel Python JavaScript Node.js Java"
+  },
+  {
+    "candidate_id": "C185",
+    "city": "Islamabad",
+    "years_exp": 6,
+    "raw_skills": [
+      "Excel",
+      "python ",
+      "Python",
+      "JavaScript",
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in Excel python  Python JavaScript Java"
+  },
+  {
+    "candidate_id": "C186",
+    "city": "Peshawar",
+    "years_exp": 4,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C187",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C188",
+    "city": "Multan",
+    "years_exp": 2,
+    "raw_skills": [
+      "python ",
+      "CSS",
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in python  CSS Java"
+  },
+  {
+    "candidate_id": "C189",
+    "city": "Multan",
+    "years_exp": 1,
+    "raw_skills": [
+      "React",
+      "Node.js",
+      "SQL",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in React Node.js SQL Excel"
+  },
+  {
+    "candidate_id": "C190",
+    "city": "Karachi",
+    "years_exp": 6,
+    "raw_skills": [
+      "Machine Learning",
+      "Java",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in Machine Learning Java SQL"
+  },
+  {
+    "candidate_id": "C191",
+    "city": "Peshawar",
+    "years_exp": 2,
+    "raw_skills": [
+      "Java",
+      "python ",
+      "Node.js",
+      "SQL",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in Java python  Node.js SQL NodeJS"
+  },
+  {
+    "candidate_id": "C192",
+    "city": "Islamabad",
+    "years_exp": 2,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C193",
+    "city": "Multan",
+    "years_exp": 6,
+    "raw_skills": [
+      "HTML",
+      "CSS",
+      "Excel",
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in HTML CSS Excel Java"
+  },
+  {
+    "candidate_id": "C194",
+    "city": "Peshawar",
+    "years_exp": 4,
+    "raw_skills": [
+      "NodeJS",
+      "React",
+      "Machine Learning"
+    ],
+    "resume_text": "Candidate with experience in NodeJS React Machine Learning"
+  },
+  {
+    "candidate_id": "C195",
+    "city": "Peshawar",
+    "years_exp": 4,
+    "raw_skills": [
+      "NodeJS",
+      "JavaScript",
+      "CSS"
+    ],
+    "resume_text": "Candidate with experience in NodeJS JavaScript CSS"
+  },
+  {
+    "candidate_id": "C196",
+    "city": "Lahore",
+    "years_exp": 3,
+    "raw_skills": [
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in SQL"
+  },
+  {
+    "candidate_id": "C197",
+    "city": "Lahore",
+    "years_exp": 0,
+    "raw_skills": [
+      "Excel",
+      "SQL",
+      "CSS",
+      "Java",
+      "React"
+    ],
+    "resume_text": "Candidate with experience in Excel SQL CSS Java React"
+  },
+  {
+    "candidate_id": "C198",
+    "city": "Lahore",
+    "years_exp": 6,
+    "raw_skills": [
+      "HTML",
+      "NodeJS",
+      "python ",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in HTML NodeJS python  Excel"
+  },
+  {
+    "candidate_id": "C199",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [
+      "Python",
+      "Java",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in Python Java SQL"
+  },
+  {
+    "candidate_id": "C200",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [
+      "Node.js",
+      "NodeJS",
+      "HTML"
+    ],
+    "resume_text": "Candidate with experience in Node.js NodeJS HTML"
+  },
+  {
+    "candidate_id": "C201",
+    "city": "Multan",
+    "years_exp": 3,
+    "raw_skills": [
+      "CSS",
+      "Machine Learning"
+    ],
+    "resume_text": "Candidate with experience in CSS Machine Learning"
+  },
+  {
+    "candidate_id": "C202",
+    "city": "Karachi",
+    "years_exp": 2,
+    "raw_skills": [
+      "React",
+      "Excel",
+      "Machine Learning",
+      "Python",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in React Excel Machine Learning Python python "
+  },
+  {
+    "candidate_id": "C203",
+    "city": "Lahore",
+    "years_exp": 4,
+    "raw_skills": [
+      "React"
+    ],
+    "resume_text": "Candidate with experience in React"
+  },
+  {
+    "candidate_id": "C204",
+    "city": "Lahore",
+    "years_exp": 5,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C205",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "React"
+    ],
+    "resume_text": "Candidate with experience in React"
+  },
+  {
+    "candidate_id": "C206",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C207",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [
+      "NodeJS",
+      "React"
+    ],
+    "resume_text": "Candidate with experience in NodeJS React"
+  },
+  {
+    "candidate_id": "C208",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [
+      "Machine Learning"
+    ],
+    "resume_text": "Candidate with experience in Machine Learning"
+  },
+  {
+    "candidate_id": "C209",
+    "city": "Lahore",
+    "years_exp": 4,
+    "raw_skills": [
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in Java"
+  },
+  {
+    "candidate_id": "C210",
+    "city": "Karachi",
+    "years_exp": 5,
+    "raw_skills": [
+      "CSS",
+      "JavaScript",
+      "Excel",
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in CSS JavaScript Excel Java"
+  },
+  {
+    "candidate_id": "C211",
+    "city": "Islamabad",
+    "years_exp": 6,
+    "raw_skills": [
+      "Node.js",
+      "Excel",
+      "React",
+      "Python",
+      "CSS"
+    ],
+    "resume_text": "Candidate with experience in Node.js Excel React Python CSS"
+  },
+  {
+    "candidate_id": "C212",
+    "city": "Multan",
+    "years_exp": 3,
+    "raw_skills": [
+      "python "
+    ],
+    "resume_text": "Candidate with experience in python "
+  },
+  {
+    "candidate_id": "C213",
+    "city": "Multan",
+    "years_exp": 2,
+    "raw_skills": [
+      "Node.js",
+      "CSS",
+      "SQL",
+      "React"
+    ],
+    "resume_text": "Candidate with experience in Node.js CSS SQL React"
+  },
+  {
+    "candidate_id": "C214",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in SQL"
+  },
+  {
+    "candidate_id": "C215",
+    "city": "Peshawar",
+    "years_exp": 3,
+    "raw_skills": [
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in SQL"
+  },
+  {
+    "candidate_id": "C216",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "Node.js",
+      "React",
+      "Python",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in Node.js React Python SQL"
+  },
+  {
+    "candidate_id": "C217",
+    "city": "Islamabad",
+    "years_exp": 1,
+    "raw_skills": [
+      "CSS",
+      "Python",
+      "HTML",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in CSS Python HTML Excel"
+  },
+  {
+    "candidate_id": "C218",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [
+      "NodeJS",
+      "JavaScript",
+      "CSS",
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in NodeJS JavaScript CSS Node.js"
+  },
+  {
+    "candidate_id": "C219",
+    "city": "Peshawar",
+    "years_exp": 3,
+    "raw_skills": [
+      "CSS",
+      "Python",
+      "Node.js",
+      "Excel",
+      "React"
+    ],
+    "resume_text": "Candidate with experience in CSS Python Node.js Excel React"
+  },
+  {
+    "candidate_id": "C220",
+    "city": "Karachi",
+    "years_exp": 1,
+    "raw_skills": [
+      "Java",
+      "python ",
+      "Node.js",
+      "NodeJS",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in Java python  Node.js NodeJS SQL"
+  },
+  {
+    "candidate_id": "C221",
+    "city": "Islamabad",
+    "years_exp": 6,
+    "raw_skills": [
+      "Machine Learning"
+    ],
+    "resume_text": "Candidate with experience in Machine Learning"
+  },
+  {
+    "candidate_id": "C222",
+    "city": "Islamabad",
+    "years_exp": 3,
+    "raw_skills": [
+      "Node.js",
+      "Java",
+      "React",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in Node.js Java React Excel"
+  },
+  {
+    "candidate_id": "C223",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C224",
+    "city": "Multan",
+    "years_exp": 6,
+    "raw_skills": [
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in JavaScript"
+  },
+  {
+    "candidate_id": "C225",
+    "city": "Lahore",
+    "years_exp": 2,
+    "raw_skills": [
+      "python ",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in python  SQL"
+  },
+  {
+    "candidate_id": "C226",
+    "city": "Peshawar",
+    "years_exp": 4,
+    "raw_skills": [
+      "python ",
+      "Excel",
+      "NodeJS",
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in python  Excel NodeJS Node.js"
+  },
+  {
+    "candidate_id": "C227",
+    "city": "Peshawar",
+    "years_exp": 6,
+    "raw_skills": [
+      "NodeJS",
+      "python ",
+      "JavaScript",
+      "Excel",
+      "Python"
+    ],
+    "resume_text": "Candidate with experience in NodeJS python  JavaScript Excel Python"
+  },
+  {
+    "candidate_id": "C228",
+    "city": "Lahore",
+    "years_exp": 5,
+    "raw_skills": [
+      "HTML",
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in HTML JavaScript"
+  },
+  {
+    "candidate_id": "C229",
+    "city": "Lahore",
+    "years_exp": 0,
+    "raw_skills": [
+      "Node.js",
+      "CSS",
+      "SQL",
+      "python ",
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in Node.js CSS SQL python  Java"
+  },
+  {
+    "candidate_id": "C230",
+    "city": "Lahore",
+    "years_exp": 1,
+    "raw_skills": [
+      "Excel",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in Excel python "
+  },
+  {
+    "candidate_id": "C231",
+    "city": "Peshawar",
+    "years_exp": 4,
+    "raw_skills": [
+      "Java",
+      "SQL",
+      "Excel",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in Java SQL Excel NodeJS"
+  },
+  {
+    "candidate_id": "C232",
+    "city": "Multan",
+    "years_exp": 4,
+    "raw_skills": [
+      "React",
+      "Java",
+      "SQL",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in React Java SQL python "
+  },
+  {
+    "candidate_id": "C233",
+    "city": "Karachi",
+    "years_exp": 5,
+    "raw_skills": [
+      "Python",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in Python NodeJS"
+  },
+  {
+    "candidate_id": "C234",
+    "city": "Islamabad",
+    "years_exp": 6,
+    "raw_skills": [
+      "JavaScript",
+      "NodeJS",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in JavaScript NodeJS python "
+  },
+  {
+    "candidate_id": "C235",
+    "city": "Lahore",
+    "years_exp": 5,
+    "raw_skills": [
+      "NodeJS",
+      "Python",
+      "SQL",
+      "Node.js",
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in NodeJS Python SQL Node.js JavaScript"
+  },
+  {
+    "candidate_id": "C236",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C237",
+    "city": "Islamabad",
+    "years_exp": 1,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C238",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [
+      "HTML"
+    ],
+    "resume_text": "Candidate with experience in HTML"
+  },
+  {
+    "candidate_id": "C239",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "JavaScript",
+      "HTML",
+      "React",
+      "CSS"
+    ],
+    "resume_text": "Candidate with experience in JavaScript HTML React CSS"
+  },
+  {
+    "candidate_id": "C240",
+    "city": "Peshawar",
+    "years_exp": 2,
+    "raw_skills": [
+      "Python",
+      "Node.js",
+      "Java",
+      "HTML"
+    ],
+    "resume_text": "Candidate with experience in Python Node.js Java HTML"
+  },
+  {
+    "candidate_id": "C241",
+    "city": "Lahore",
+    "years_exp": 0,
+    "raw_skills": [
+      "python "
+    ],
+    "resume_text": "Candidate with experience in python "
+  },
+  {
+    "candidate_id": "C242",
+    "city": "Islamabad",
+    "years_exp": 1,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C243",
+    "city": "Lahore",
+    "years_exp": 0,
+    "raw_skills": [
+      "NodeJS",
+      "Python",
+      "Java",
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in NodeJS Python Java Node.js"
+  },
+  {
+    "candidate_id": "C244",
+    "city": "Multan",
+    "years_exp": 3,
+    "raw_skills": [
+      "SQL",
+      "Machine Learning",
+      "python ",
+      "HTML",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in SQL Machine Learning python  HTML Excel"
+  },
+  {
+    "candidate_id": "C245",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [
+      "HTML",
+      "python ",
+      "Excel",
+      "Machine Learning"
+    ],
+    "resume_text": "Candidate with experience in HTML python  Excel Machine Learning"
+  },
+  {
+    "candidate_id": "C246",
+    "city": "Lahore",
+    "years_exp": 5,
+    "raw_skills": [
+      "CSS",
+      "Machine Learning",
+      "Node.js",
+      "Excel",
+      "Python"
+    ],
+    "resume_text": "Candidate with experience in CSS Machine Learning Node.js Excel Python"
+  },
+  {
+    "candidate_id": "C247",
+    "city": "Multan",
+    "years_exp": 5,
+    "raw_skills": [
+      "SQL",
+      "CSS",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in SQL CSS python "
+  },
+  {
+    "candidate_id": "C248",
+    "city": "Lahore",
+    "years_exp": 3,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C249",
+    "city": "Peshawar",
+    "years_exp": 6,
+    "raw_skills": [
+      "Java",
+      "python ",
+      "React",
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in Java python  React Node.js"
+  },
+  {
+    "candidate_id": "C250",
+    "city": "Multan",
+    "years_exp": 6,
+    "raw_skills": [
+      "NodeJS",
+      "SQL",
+      "HTML",
+      "Machine Learning",
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in NodeJS SQL HTML Machine Learning Node.js"
+  },
+  {
+    "candidate_id": "C251",
+    "city": "Karachi",
+    "years_exp": 4,
+    "raw_skills": [
+      "SQL",
+      "python ",
+      "CSS",
+      "Machine Learning"
+    ],
+    "resume_text": "Candidate with experience in SQL python  CSS Machine Learning"
+  },
+  {
+    "candidate_id": "C252",
+    "city": "Multan",
+    "years_exp": 4,
+    "raw_skills": [
+      "JavaScript",
+      "SQL",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in JavaScript SQL NodeJS"
+  },
+  {
+    "candidate_id": "C253",
+    "city": "Multan",
+    "years_exp": 3,
+    "raw_skills": [
+      "React",
+      "python ",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in React python  NodeJS"
+  },
+  {
+    "candidate_id": "C254",
+    "city": "Lahore",
+    "years_exp": 0,
+    "raw_skills": [
+      "Node.js",
+      "NodeJS",
+      "Java",
+      "Excel",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in Node.js NodeJS Java Excel python "
+  },
+  {
+    "candidate_id": "C255",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C256",
+    "city": "Peshawar",
+    "years_exp": 6,
+    "raw_skills": [
+      "React",
+      "NodeJS",
+      "Java",
+      "Machine Learning",
+      "Python"
+    ],
+    "resume_text": "Candidate with experience in React NodeJS Java Machine Learning Python"
+  },
+  {
+    "candidate_id": "C257",
+    "city": "Islamabad",
+    "years_exp": 4,
+    "raw_skills": [
+      "NodeJS",
+      "CSS",
+      "python ",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in NodeJS CSS python  SQL"
+  },
+  {
+    "candidate_id": "C258",
+    "city": "Lahore",
+    "years_exp": 6,
+    "raw_skills": [
+      "Python",
+      "Node.js",
+      "HTML",
+      "CSS",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in Python Node.js HTML CSS NodeJS"
+  },
+  {
+    "candidate_id": "C259",
+    "city": "Multan",
+    "years_exp": 1,
+    "raw_skills": [
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in Java"
+  },
+  {
+    "candidate_id": "C260",
+    "city": "Islamabad",
+    "years_exp": 6,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C261",
+    "city": "Peshawar",
+    "years_exp": 1,
+    "raw_skills": [
+      "python ",
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in python  Node.js"
+  },
+  {
+    "candidate_id": "C262",
+    "city": "Peshawar",
+    "years_exp": 0,
+    "raw_skills": [
+      "Machine Learning",
+      "HTML",
+      "CSS"
+    ],
+    "resume_text": "Candidate with experience in Machine Learning HTML CSS"
+  },
+  {
+    "candidate_id": "C263",
+    "city": "Islamabad",
+    "years_exp": 2,
+    "raw_skills": [
+      "CSS",
+      "Node.js",
+      "Python",
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in CSS Node.js Python Java"
+  },
+  {
+    "candidate_id": "C264",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [
+      "NodeJS",
+      "Python"
+    ],
+    "resume_text": "Candidate with experience in NodeJS Python"
+  },
+  {
+    "candidate_id": "C265",
+    "city": "Lahore",
+    "years_exp": 0,
+    "raw_skills": [
+      "CSS",
+      "SQL",
+      "python ",
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in CSS SQL python  Java"
+  },
+  {
+    "candidate_id": "C266",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "Machine Learning",
+      "JavaScript",
+      "SQL",
+      "HTML",
+      "Excel"
+    ],
+    "resume_text": "Candidate with experience in Machine Learning JavaScript SQL HTML Excel"
+  },
+  {
+    "candidate_id": "C267",
+    "city": "Peshawar",
+    "years_exp": 0,
+    "raw_skills": [
+      "Node.js",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in Node.js NodeJS"
+  },
+  {
+    "candidate_id": "C268",
+    "city": "Karachi",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C269",
+    "city": "Multan",
+    "years_exp": 4,
+    "raw_skills": [
+      "Python",
+      "CSS",
+      "python ",
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in Python CSS python  Node.js"
+  },
+  {
+    "candidate_id": "C270",
+    "city": "Islamabad",
+    "years_exp": 1,
+    "raw_skills": [
+      "HTML",
+      "Excel",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in HTML Excel SQL"
+  },
+  {
+    "candidate_id": "C271",
+    "city": "Islamabad",
+    "years_exp": 5,
+    "raw_skills": [
+      "python ",
+      "NodeJS",
+      "SQL",
+      "React"
+    ],
+    "resume_text": "Candidate with experience in python  NodeJS SQL React"
+  },
+  {
+    "candidate_id": "C272",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [
+      "CSS",
+      "Node.js",
+      "Python",
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in CSS Node.js Python JavaScript"
+  },
+  {
+    "candidate_id": "C273",
+    "city": "Karachi",
+    "years_exp": 2,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C274",
+    "city": "Islamabad",
+    "years_exp": 2,
+    "raw_skills": [
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in Java"
+  },
+  {
+    "candidate_id": "C275",
+    "city": "Multan",
+    "years_exp": 4,
+    "raw_skills": [
+      "python ",
+      "Python"
+    ],
+    "resume_text": "Candidate with experience in python  Python"
+  },
+  {
+    "candidate_id": "C276",
+    "city": "Multan",
+    "years_exp": 6,
+    "raw_skills": [
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in Java"
+  },
+  {
+    "candidate_id": "C277",
+    "city": "Multan",
+    "years_exp": 0,
+    "raw_skills": [
+      "JavaScript",
+      "Machine Learning",
+      "CSS",
+      "NodeJS",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in JavaScript Machine Learning CSS NodeJS python "
+  },
+  {
+    "candidate_id": "C278",
+    "city": "Islamabad",
+    "years_exp": 4,
+    "raw_skills": [
+      "Python",
+      "Excel",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in Python Excel python "
+  },
+  {
+    "candidate_id": "C279",
+    "city": "Lahore",
+    "years_exp": 4,
+    "raw_skills": [
+      "SQL",
+      "CSS",
+      "React",
+      "Node.js"
+    ],
+    "resume_text": "Candidate with experience in SQL CSS React Node.js"
+  },
+  {
+    "candidate_id": "C280",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C281",
+    "city": "Lahore",
+    "years_exp": 1,
+    "raw_skills": [
+      "Excel",
+      "NodeJS",
+      "python ",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in Excel NodeJS python  SQL"
+  },
+  {
+    "candidate_id": "C282",
+    "city": "Lahore",
+    "years_exp": 4,
+    "raw_skills": [
+      "HTML",
+      "SQL",
+      "Machine Learning"
+    ],
+    "resume_text": "Candidate with experience in HTML SQL Machine Learning"
+  },
+  {
+    "candidate_id": "C283",
+    "city": "Karachi",
+    "years_exp": 3,
+    "raw_skills": [
+      "React",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in React NodeJS"
+  },
+  {
+    "candidate_id": "C284",
+    "city": "Peshawar",
+    "years_exp": 0,
+    "raw_skills": [
+      "python "
+    ],
+    "resume_text": "Candidate with experience in python "
+  },
+  {
+    "candidate_id": "C285",
+    "city": "Karachi",
+    "years_exp": 1,
+    "raw_skills": [
+      "Machine Learning",
+      "JavaScript",
+      "NodeJS",
+      "HTML"
+    ],
+    "resume_text": "Candidate with experience in Machine Learning JavaScript NodeJS HTML"
+  },
+  {
+    "candidate_id": "C286",
+    "city": "Karachi",
+    "years_exp": 2,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C287",
+    "city": "Peshawar",
+    "years_exp": 0,
+    "raw_skills": [
+      "Java"
+    ],
+    "resume_text": "Candidate with experience in Java"
+  },
+  {
+    "candidate_id": "C288",
+    "city": "Peshawar",
+    "years_exp": 3,
+    "raw_skills": [
+      "python ",
+      "Java",
+      "Excel",
+      "HTML",
+      "Machine Learning"
+    ],
+    "resume_text": "Candidate with experience in python  Java Excel HTML Machine Learning"
+  },
+  {
+    "candidate_id": "C289",
+    "city": "Multan",
+    "years_exp": 2,
+    "raw_skills": [
+      "NodeJS",
+      "Java",
+      "Excel",
+      "python ",
+      "HTML"
+    ],
+    "resume_text": "Candidate with experience in NodeJS Java Excel python  HTML"
+  },
+  {
+    "candidate_id": "C290",
+    "city": "Islamabad",
+    "years_exp": 6,
+    "raw_skills": [
+      "HTML",
+      "Python"
+    ],
+    "resume_text": "Candidate with experience in HTML Python"
+  },
+  {
+    "candidate_id": "C291",
+    "city": "Islamabad",
+    "years_exp": 5,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C292",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "Python",
+      "React",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in Python React NodeJS"
+  },
+  {
+    "candidate_id": "C293",
+    "city": "Multan",
+    "years_exp": 6,
+    "raw_skills": [
+      "python ",
+      "HTML",
+      "CSS",
+      "Machine Learning",
+      "SQL"
+    ],
+    "resume_text": "Candidate with experience in python  HTML CSS Machine Learning SQL"
+  },
+  {
+    "candidate_id": "C294",
+    "city": "Peshawar",
+    "years_exp": 5,
+    "raw_skills": [
+      "Python",
+      "Excel",
+      "HTML",
+      "JavaScript",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in Python Excel HTML JavaScript NodeJS"
+  },
+  {
+    "candidate_id": "C295",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [
+      "Java",
+      "Python",
+      "Excel",
+      "python "
+    ],
+    "resume_text": "Candidate with experience in Java Python Excel python "
+  },
+  {
+    "candidate_id": "C296",
+    "city": "Multan",
+    "years_exp": 5,
+    "raw_skills": [
+      "CSS",
+      "Java",
+      "Python",
+      "JavaScript"
+    ],
+    "resume_text": "Candidate with experience in CSS Java Python JavaScript"
+  },
+  {
+    "candidate_id": "C297",
+    "city": "Islamabad",
+    "years_exp": 2,
+    "raw_skills": [
+      "Machine Learning",
+      "HTML",
+      "Java",
+      "NodeJS"
+    ],
+    "resume_text": "Candidate with experience in Machine Learning HTML Java NodeJS"
+  },
+  {
+    "candidate_id": "C298",
+    "city": "Lahore",
+    "years_exp": 3,
+    "raw_skills": [
+      "SQL",
+      "NodeJS",
+      "HTML"
+    ],
+    "resume_text": "Candidate with experience in SQL NodeJS HTML"
+  },
+  {
+    "candidate_id": "C299",
+    "city": "Islamabad",
+    "years_exp": 0,
+    "raw_skills": [],
+    "resume_text": "Candidate with experience in "
+  },
+  {
+    "candidate_id": "C300",
+    "city": "Peshawar",
+    "years_exp": 0,
+    "raw_skills": [
+      "CSS",
+      "SQL",
+      "Node.js",
+      "HTML"
+    ],
+    "resume_text": "Candidate with experience in CSS SQL Node.js HTML"
+  }
+]
