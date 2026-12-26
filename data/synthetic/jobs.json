@@ -1,0 +1,844 @@
+[
+  {
+    "job_id": "J001",
+    "title": "Backend Developer",
+    "required_skills": [
+      "Java",
+      "SQL",
+      "React"
+    ],
+    "preferred_skills": [
+      "Machine Learning",
+      "SQL"
+    ],
+    "created_at": "2026-01-22T00:00:00"
+  },
+  {
+    "job_id": "J002",
+    "title": "Python Developer",
+    "required_skills": [
+      "HTML",
+      "Machine Learning",
+      "React"
+    ],
+    "preferred_skills": [
+      "HTML"
+    ],
+    "created_at": "2026-06-15T00:00:00"
+  },
+  {
+    "job_id": "J003",
+    "title": "Data Analyst",
+    "required_skills": [
+      "Machine Learning",
+      "HTML",
+      "React",
+      "Python"
+    ],
+    "preferred_skills": [
+      "Node.js",
+      "SQL"
+    ],
+    "created_at": "2026-03-29T00:00:00"
+  },
+  {
+    "job_id": "J004",
+    "title": "Machine Learning Engineer",
+    "required_skills": [
+      "JavaScript",
+      "CSS",
+      "SQL"
+    ],
+    "preferred_skills": [
+      "Java"
+    ],
+    "created_at": "2026-01-26T00:00:00"
+  },
+  {
+    "job_id": "J005",
+    "title": "Backend Developer",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "Python",
+      "React"
+    ],
+    "preferred_skills": [
+      "CSS",
+      "SQL"
+    ],
+    "created_at": "2026-04-07T00:00:00"
+  },
+  {
+    "job_id": "J006",
+    "title": "Python Developer",
+    "required_skills": [
+      "SQL",
+      "CSS"
+    ],
+    "preferred_skills": [
+      "CSS",
+      "SQL",
+      "Excel"
+    ],
+    "created_at": "2026-04-16T00:00:00"
+  },
+  {
+    "job_id": "J007",
+    "title": "Machine Learning Engineer",
+    "required_skills": [
+      "JavaScript",
+      "Excel",
+      "Node.js"
+    ],
+    "preferred_skills": [
+      "Excel",
+      "JavaScript",
+      "HTML"
+    ],
+    "created_at": "2026-05-01T00:00:00"
+  },
+  {
+    "job_id": "J008",
+    "title": "Backend Developer",
+    "required_skills": [
+      "React",
+      "Excel"
+    ],
+    "preferred_skills": [
+      "Node.js",
+      "Machine Learning"
+    ],
+    "created_at": "2026-05-16T00:00:00"
+  },
+  {
+    "job_id": "J009",
+    "title": "Software Tester",
+    "required_skills": [
+      "SQL",
+      "JavaScript",
+      "CSS"
+    ],
+    "preferred_skills": [
+      "Python",
+      "Excel"
+    ],
+    "created_at": "2026-04-06T00:00:00"
+  },
+  {
+    "job_id": "J010",
+    "title": "Machine Learning Engineer",
+    "required_skills": [
+      "Java",
+      "HTML",
+      "CSS",
+      "SQL"
+    ],
+    "preferred_skills": [
+      "SQL"
+    ],
+    "created_at": "2026-04-26T00:00:00"
+  },
+  {
+    "job_id": "J011",
+    "title": "Frontend Developer",
+    "required_skills": [
+      "SQL",
+      "Machine Learning",
+      "Java",
+      "Excel"
+    ],
+    "preferred_skills": [
+      "React",
+      "Python"
+    ],
+    "created_at": "2026-01-14T00:00:00"
+  },
+  {
+    "job_id": "J012",
+    "title": "Data Analyst",
+    "required_skills": [
+      "HTML",
+      "React",
+      "JavaScript"
+    ],
+    "preferred_skills": [
+      "Java",
+      "React"
+    ],
+    "created_at": "2026-01-08T00:00:00"
+  },
+  {
+    "job_id": "J013",
+    "title": "Machine Learning Engineer",
+    "required_skills": [
+      "Java",
+      "React",
+      "SQL"
+    ],
+    "preferred_skills": [
+      "Python"
+    ],
+    "created_at": "2026-05-01T00:00:00"
+  },
+  {
+    "job_id": "J014",
+    "title": "Python Developer",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "HTML",
+      "Node.js"
+    ],
+    "preferred_skills": [
+      "Java"
+    ],
+    "created_at": "2026-03-07T00:00:00"
+  },
+  {
+    "job_id": "J015",
+    "title": "Python Developer",
+    "required_skills": [
+      "SQL",
+      "HTML"
+    ],
+    "preferred_skills": [
+      "CSS",
+      "HTML",
+      "Machine Learning"
+    ],
+    "created_at": "2026-03-15T00:00:00"
+  },
+  {
+    "job_id": "J016",
+    "title": "Frontend Developer",
+    "required_skills": [
+      "Node.js",
+      "Java"
+    ],
+    "preferred_skills": [
+      "JavaScript"
+    ],
+    "created_at": "2026-06-13T00:00:00"
+  },
+  {
+    "job_id": "J017",
+    "title": "Python Developer",
+    "required_skills": [
+      "Excel",
+      "Java",
+      "HTML",
+      "Machine Learning"
+    ],
+    "preferred_skills": [
+      "CSS",
+      "HTML"
+    ],
+    "created_at": "2026-06-11T00:00:00"
+  },
+  {
+    "job_id": "J018",
+    "title": "Data Analyst",
+    "required_skills": [
+      "CSS",
+      "JavaScript",
+      "SQL",
+      "Excel"
+    ],
+    "preferred_skills": [
+      "Python",
+      "React"
+    ],
+    "created_at": "2026-05-27T00:00:00"
+  },
+  {
+    "job_id": "J019",
+    "title": "Backend Developer",
+    "required_skills": [
+      "SQL",
+      "Java",
+      "React"
+    ],
+    "preferred_skills": [
+      "HTML"
+    ],
+    "created_at": "2026-05-10T00:00:00"
+  },
+  {
+    "job_id": "J020",
+    "title": "Machine Learning Engineer",
+    "required_skills": [
+      "HTML",
+      "Python",
+      "Machine Learning",
+      "Excel"
+    ],
+    "preferred_skills": [
+      "Python",
+      "Machine Learning"
+    ],
+    "created_at": "2026-03-06T00:00:00"
+  },
+  {
+    "job_id": "J021",
+    "title": "Software Tester",
+    "required_skills": [
+      "Python",
+      "React",
+      "Java",
+      "SQL"
+    ],
+    "preferred_skills": [
+      "Java"
+    ],
+    "created_at": "2026-05-29T00:00:00"
+  },
+  {
+    "job_id": "J022",
+    "title": "AI Engineer",
+    "required_skills": [
+      "React",
+      "SQL",
+      "Python",
+      "HTML"
+    ],
+    "preferred_skills": [
+      "React",
+      "SQL",
+      "Excel"
+    ],
+    "created_at": "2026-05-03T00:00:00"
+  },
+  {
+    "job_id": "J023",
+    "title": "Data Analyst",
+    "required_skills": [
+      "SQL",
+      "CSS",
+      "Java",
+      "React"
+    ],
+    "preferred_skills": [
+      "Python",
+      "Node.js"
+    ],
+    "created_at": "2026-01-12T00:00:00"
+  },
+  {
+    "job_id": "J024",
+    "title": "Software Tester",
+    "required_skills": [
+      "Python",
+      "React"
+    ],
+    "preferred_skills": [
+      "HTML",
+      "Machine Learning"
+    ],
+    "created_at": "2026-05-20T00:00:00"
+  },
+  {
+    "job_id": "J025",
+    "title": "Software Tester",
+    "required_skills": [
+      "Node.js",
+      "Python",
+      "JavaScript"
+    ],
+    "preferred_skills": [
+      "React",
+      "Python"
+    ],
+    "created_at": "2026-06-17T00:00:00"
+  },
+  {
+    "job_id": "J026",
+    "title": "Frontend Developer",
+    "required_skills": [
+      "Node.js",
+      "Java",
+      "React"
+    ],
+    "preferred_skills": [
+      "Machine Learning",
+      "Excel"
+    ],
+    "created_at": "2026-03-28T00:00:00"
+  },
+  {
+    "job_id": "J027",
+    "title": "Software Tester",
+    "required_skills": [
+      "Excel",
+      "CSS"
+    ],
+    "preferred_skills": [
+      "HTML",
+      "Node.js"
+    ],
+    "created_at": "2026-01-22T00:00:00"
+  },
+  {
+    "job_id": "J028",
+    "title": "Machine Learning Engineer",
+    "required_skills": [
+      "Machine Learning",
+      "Java",
+      "CSS",
+      "Node.js"
+    ],
+    "preferred_skills": [
+      "HTML"
+    ],
+    "created_at": "2026-03-24T00:00:00"
+  },
+  {
+    "job_id": "J029",
+    "title": "Backend Developer",
+    "required_skills": [
+      "Java",
+      "React"
+    ],
+    "preferred_skills": [
+      "Node.js",
+      "CSS",
+      "Excel"
+    ],
+    "created_at": "2026-04-20T00:00:00"
+  },
+  {
+    "job_id": "J030",
+    "title": "Backend Developer",
+    "required_skills": [
+      "Excel",
+      "React"
+    ],
+    "preferred_skills": [
+      "Python",
+      "React"
+    ],
+    "created_at": "2026-04-22T00:00:00"
+  },
+  {
+    "job_id": "J031",
+    "title": "Python Developer",
+    "required_skills": [
+      "Python",
+      "Java",
+      "Machine Learning"
+    ],
+    "preferred_skills": [
+      "HTML",
+      "SQL"
+    ],
+    "created_at": "2026-02-06T00:00:00"
+  },
+  {
+    "job_id": "J032",
+    "title": "Machine Learning Engineer",
+    "required_skills": [
+      "Excel",
+      "Python",
+      "SQL",
+      "HTML"
+    ],
+    "preferred_skills": [
+      "React"
+    ],
+    "created_at": "2026-04-09T00:00:00"
+  },
+  {
+    "job_id": "J033",
+    "title": "Backend Developer",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Excel",
+      "HTML"
+    ],
+    "preferred_skills": [
+      "Excel",
+      "Java"
+    ],
+    "created_at": "2026-02-05T00:00:00"
+  },
+  {
+    "job_id": "J034",
+    "title": "Python Developer",
+    "required_skills": [
+      "React",
+      "Machine Learning",
+      "CSS",
+      "Excel"
+    ],
+    "preferred_skills": [
+      "JavaScript",
+      "Java"
+    ],
+    "created_at": "2026-02-17T00:00:00"
+  },
+  {
+    "job_id": "J035",
+    "title": "Data Analyst",
+    "required_skills": [
+      "HTML",
+      "Machine Learning",
+      "Java"
+    ],
+    "preferred_skills": [
+      "Node.js",
+      "Excel"
+    ],
+    "created_at": "2026-06-06T00:00:00"
+  },
+  {
+    "job_id": "J036",
+    "title": "Frontend Developer",
+    "required_skills": [
+      "Excel",
+      "JavaScript",
+      "Java"
+    ],
+    "preferred_skills": [
+      "Java"
+    ],
+    "created_at": "2026-02-14T00:00:00"
+  },
+  {
+    "job_id": "J037",
+    "title": "Backend Developer",
+    "required_skills": [
+      "Excel",
+      "Java",
+      "React",
+      "CSS"
+    ],
+    "preferred_skills": [
+      "Java",
+      "HTML"
+    ],
+    "created_at": "2026-03-16T00:00:00"
+  },
+  {
+    "job_id": "J038",
+    "title": "Software Tester",
+    "required_skills": [
+      "SQL",
+      "CSS",
+      "React"
+    ],
+    "preferred_skills": [
+      "JavaScript",
+      "Java",
+      "CSS"
+    ],
+    "created_at": "2026-02-05T00:00:00"
+  },
+  {
+    "job_id": "J039",
+    "title": "Frontend Developer",
+    "required_skills": [
+      "Excel",
+      "Python"
+    ],
+    "preferred_skills": [
+      "HTML",
+      "React"
+    ],
+    "created_at": "2026-05-22T00:00:00"
+  },
+  {
+    "job_id": "J040",
+    "title": "Frontend Developer",
+    "required_skills": [
+      "CSS",
+      "Java"
+    ],
+    "preferred_skills": [
+      "Node.js"
+    ],
+    "created_at": "2026-05-03T00:00:00"
+  },
+  {
+    "job_id": "J041",
+    "title": "Frontend Developer",
+    "required_skills": [
+      "Machine Learning",
+      "CSS",
+      "Java",
+      "Excel"
+    ],
+    "preferred_skills": [
+      "Java",
+      "Excel"
+    ],
+    "created_at": "2026-06-24T00:00:00"
+  },
+  {
+    "job_id": "J042",
+    "title": "Backend Developer",
+    "required_skills": [
+      "React",
+      "SQL",
+      "HTML",
+      "Machine Learning"
+    ],
+    "preferred_skills": [
+      "Machine Learning"
+    ],
+    "created_at": "2026-01-15T00:00:00"
+  },
+  {
+    "job_id": "J043",
+    "title": "Machine Learning Engineer",
+    "required_skills": [
+      "HTML",
+      "SQL"
+    ],
+    "preferred_skills": [
+      "SQL",
+      "CSS"
+    ],
+    "created_at": "2026-02-27T00:00:00"
+  },
+  {
+    "job_id": "J044",
+    "title": "Machine Learning Engineer",
+    "required_skills": [
+      "HTML",
+      "Node.js",
+      "Java"
+    ],
+    "preferred_skills": [
+      "JavaScript",
+      "HTML"
+    ],
+    "created_at": "2026-02-02T00:00:00"
+  },
+  {
+    "job_id": "J045",
+    "title": "AI Engineer",
+    "required_skills": [
+      "Node.js",
+      "HTML",
+      "Java",
+      "CSS"
+    ],
+    "preferred_skills": [
+      "SQL",
+      "CSS",
+      "HTML"
+    ],
+    "created_at": "2026-06-09T00:00:00"
+  },
+  {
+    "job_id": "J046",
+    "title": "Python Developer",
+    "required_skills": [
+      "CSS",
+      "React",
+      "Python",
+      "Machine Learning"
+    ],
+    "preferred_skills": [
+      "Java"
+    ],
+    "created_at": "2026-06-14T00:00:00"
+  },
+  {
+    "job_id": "J047",
+    "title": "AI Engineer",
+    "required_skills": [
+      "Node.js",
+      "JavaScript",
+      "Machine Learning",
+      "CSS"
+    ],
+    "preferred_skills": [
+      "Python",
+      "Excel",
+      "Node.js"
+    ],
+    "created_at": "2026-03-19T00:00:00"
+  },
+  {
+    "job_id": "J048",
+    "title": "Data Analyst",
+    "required_skills": [
+      "JavaScript",
+      "Machine Learning",
+      "Node.js"
+    ],
+    "preferred_skills": [
+      "Java",
+      "Python"
+    ],
+    "created_at": "2026-04-23T00:00:00"
+  },
+  {
+    "job_id": "J049",
+    "title": "Machine Learning Engineer",
+    "required_skills": [
+      "Excel",
+      "CSS",
+      "JavaScript"
+    ],
+    "preferred_skills": [
+      "CSS",
+      "SQL"
+    ],
+    "created_at": "2026-03-23T00:00:00"
+  },
+  {
+    "job_id": "J050",
+    "title": "Python Developer",
+    "required_skills": [
+      "React",
+      "Machine Learning",
+      "SQL",
+      "HTML"
+    ],
+    "preferred_skills": [
+      "HTML",
+      "CSS"
+    ],
+    "created_at": "2026-03-23T00:00:00"
+  },
+  {
+    "job_id": "J051",
+    "title": "Data Analyst",
+    "required_skills": [
+      "Excel",
+      "Java"
+    ],
+    "preferred_skills": [
+      "Excel",
+      "JavaScript"
+    ],
+    "created_at": "2026-01-25T00:00:00"
+  },
+  {
+    "job_id": "J052",
+    "title": "Software Tester",
+    "required_skills": [
+      "Node.js",
+      "Machine Learning"
+    ],
+    "preferred_skills": [
+      "Machine Learning",
+      "JavaScript",
+      "SQL"
+    ],
+    "created_at": "2026-03-25T00:00:00"
+  },
+  {
+    "job_id": "J053",
+    "title": "Frontend Developer",
+    "required_skills": [
+      "React",
+      "JavaScript",
+      "SQL",
+      "HTML"
+    ],
+    "preferred_skills": [
+      "Excel",
+      "CSS",
+      "Node.js"
+    ],
+    "created_at": "2026-01-06T00:00:00"
+  },
+  {
+    "job_id": "J054",
+    "title": "Backend Developer",
+    "required_skills": [
+      "Machine Learning",
+      "HTML"
+    ],
+    "preferred_skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "created_at": "2026-04-01T00:00:00"
+  },
+  {
+    "job_id": "J055",
+    "title": "Machine Learning Engineer",
+    "required_skills": [
+      "Python",
+      "Node.js"
+    ],
+    "preferred_skills": [
+      "CSS",
+      "Excel"
+    ],
+    "created_at": "2026-05-18T00:00:00"
+  },
+  {
+    "job_id": "J056",
+    "title": "AI Engineer",
+    "required_skills": [
+      "Java",
+      "Machine Learning"
+    ],
+    "preferred_skills": [
+      "Node.js"
+    ],
+    "created_at": "2026-04-04T00:00:00"
+  },
+  {
+    "job_id": "J057",
+    "title": "Backend Developer",
+    "required_skills": [
+      "React",
+      "Python",
+      "Machine Learning"
+    ],
+    "preferred_skills": [
+      "CSS"
+    ],
+    "created_at": "2026-02-19T00:00:00"
+  },
+  {
+    "job_id": "J058",
+    "title": "Software Tester",
+    "required_skills": [
+      "HTML",
+      "Node.js",
+      "Java"
+    ],
+    "preferred_skills": [
+      "HTML",
+      "Excel"
+    ],
+    "created_at": "2026-05-21T00:00:00"
+  },
+  {
+    "job_id": "J059",
+    "title": "Machine Learning Engineer",
+    "required_skills": [
+      "CSS",
+      "Java",
+      "SQL"
+    ],
+    "preferred_skills": [
+      "Machine Learning"
+    ],
+    "created_at": "2026-03-28T00:00:00"
+  },
+  {
+    "job_id": "J060",
+    "title": "Python Developer",
+    "required_skills": [
+      "React",
+      "SQL",
+      "JavaScript",
+      "Node.js"
+    ],
+    "preferred_skills": [
+      "Machine Learning",
+      "HTML",
+      "Python"
+    ],
+    "created_at": "2026-01-10T00:00:00"
+  }
+]
